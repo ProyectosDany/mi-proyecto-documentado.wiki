@@ -5,4 +5,4 @@
 - [[Uso Básico]]
 - [[Contribuyendo]]
 
-#Crea la página de inicio de la wiki.
+# Crea la página de inicio de la wiki.
